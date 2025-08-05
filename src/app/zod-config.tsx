@@ -1,11 +1,10 @@
 "use client";
 
-import { PropsWithChildren, useEffect } from "react";
+import { PropsWithChildren } from "react";
 import z from "zod";
 
+z.config({ jitless: true });
+
 export const ZodConfig = ({ children }: PropsWithChildren) => {
-  useEffect(() => {
-    z.config({ jitless: true });
-  }, []);
   return children;
 };
